@@ -83,8 +83,7 @@ OS project/
 - [Installation Guide](docs/INSTALLATION.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Flowcharts](docs/FLOWCHARTS.md)
-- [Viva Q&A](docs/VIVA.md)
 
 ## Authors
 
-Operating Systems — Final Year CCP Project
+Muaz Bin Khalid
